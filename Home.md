@@ -1,3 +1,2 @@
-Welcome to the Adobe-DC-ADMX wiki!
-
-I will be adding to this.
+Go here:
+[Documentation](README.md)
