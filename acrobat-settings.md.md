@@ -6,7 +6,7 @@
 
 # Acrobat DC Settings
 
-Complete list of 136 Acrobat DC policies in the v2.7 ADMX templates, sorted by category.
+Complete list of 140 Acrobat DC policies in the v2.9 ADMX templates, sorted by category.
 
 ## Cloud & Connectors
 
@@ -17,7 +17,7 @@ Complete list of 136 Acrobat DC policies in the v2.7 ADMX templates, sorted by c
 | Document Cloud Services | ``bToggleAdobeDocumentServices`` | Disables Document Cloud service access except those features controlled by the other preferences. |
 | Document Cloud Storage | ``bToggleDocumentCloud`` | Enable Document Cloud storage. |
 | Dropbox Cloud Connector | ``bDropboxConnectorEnabled`` | Enable connection to the Dropbox cloud when bToggleWebConnectors is set to 1. |
-| Enable Generative AI | ``bEnableGentech`` | Enable generative AI features in Acrobat and Reader. |
+| Generative AI Technology | ``bEnableGentech`` | Enable generative AI features in Acrobat and Reader. |
 | Google Drive Connector | ``bGoogleDriveConnectorEnabled`` | Enable connection to the Google Drive cloud when bToggleWebConnectors is set to 1. |
 | Hide Fill & Sign Send a Copy Button | ``bToggleSendACopy`` | Hide the Send a Copy button from the Fill & Sign tool in Acrobat and Reader. |
 | Hide Sign Out Menu Item | ``bSuppressSignOut`` | Specifies whether the sign-in and sign-out Help menu item should be enabled. |
@@ -74,8 +74,10 @@ Complete list of 136 Acrobat DC policies in the v2.7 ADMX templates, sorted by c
 
 | ![FriendlyName](https://img.shields.io/badge/FriendlyName-316dca?style=flat-square) | ![ValueName](https://img.shields.io/badge/ValueName-316dca?style=flat-square) | ![Summary](https://img.shields.io/badge/Summary-316dca?style=flat-square) |
 |---|---|---|
+| 3D Content in PDFs | ``bEnable3D`` | Trust and render 3D content in PDFs. |
 | Attachment Extension Blocklist in Dialogs | ``bEnableBlacklistForOpenSave`` | Reverts the tBuiltInPermList behavior to that of the pre 21.011.20029 build. |
 | Block PDF Link Actions | ``bDisablePDFRedirectionActions`` | Block specific PDF actions (listed below) which result in opening a link. |
+| Built-in Attachment Permissions List | ``tBuiltInPermList`` | Defines the white and black list of file types that can be saved and opened from a document. |
 | Certification Status in Protected View | ``bEnablePVCertificateBasedTrust`` | Specifies whether a document's certification status should appear in the Protected View document message bar. |
 | Enhanced Security in Browser | ``bEnhancedSecurityInBrowser`` | Toggles enhanced security when the application is running in the browser. |
 | Enhanced Security Standalone | ``bEnhancedSecurityStandalone`` | Toggles enhanced security for the standalone application. |
@@ -83,6 +85,7 @@ Complete list of 136 Acrobat DC policies in the v2.7 ADMX templates, sorted by c
 | Flash Editing Tools | ``EnableFlashEditing`` | Enable the Flash tools for adding annotations or Flash in the Rich Media app. |
 | Protected View Exit Shortcut Key | ``bEnablePVSwitchoutShortcut`` | Enables a shortcut key that allows users to exit Protected View for a specific document. |
 | Protected View Mode | ``iProtectedView`` | Use Protected View never (default), for files from an untrusted location (recommended), or always. |
+| Unlisted Attachment Type Permissions | ``iUnlistedAttachmentTypePerm`` | Specifies the default permissions for file types that aren't listed in the default or user-specified lists. |
 
 ## Security: Trust & Permissions
 
@@ -147,6 +150,7 @@ Complete list of 136 Acrobat DC policies in the v2.7 ADMX templates, sorted by c
 | Hide In-Product Notifications Bell | ``bEnableBellButton`` | Hide in-product messages. |
 | Hide Send Feedback Icon | ``bToggleShareFeedback`` | Show the Send Feedback icon. |
 | Home Screen To Do List | ``bToggleToDoList`` | Show a "to do" list on the Home screen. |
+| Reader mode on Acrobat (Unified x64) | ``bIsSCReducedModeEnforcedEx`` | Enforces reduced (Reader-like) mode for Unified Acrobat so users can open PDFs without signing in with an Adobe ID. |
 | Scan Tab in Home View | ``bShowScanTabInHomeView`` | Disable the Scan tab in Home view. |
 | Show Desktop Notification Toasts | ``bToggleNotificationToasts`` | Hide desktop notifications. |
 | Show PDF Ownership Notification | ``bTogglePDFOwnershipToasts`` | Show a notification on machine startup that allows the user to make Acrobat the default PDF viewer. |
