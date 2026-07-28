@@ -4,7 +4,7 @@
 
 # Adobe DC ADMX/ADML Documentation
 
-Detailed policy reference pages, changelogs, and curated guides live under [Documentation/](Documentation/).
+Detailed policy reference pages, changelogs, and curated guides live under the pages below.
 
 ## Quick Links
 
