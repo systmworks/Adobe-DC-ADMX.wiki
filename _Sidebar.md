@@ -1,10 +1,10 @@
 ### Documentation
 
-* [Screenshots](Screenshots)
+* [User Settings](User-Settings)
+* [Changelog](Changelog)
+* [ADMX Install Guide](ADMX-Install-Guide)
 * [Suppress Nags and Upsells](Suppress-Nags-and-Upsells)
 * [Device Settings](Device-Settings)
-* [Changelog](Changelog)
+* [Screenshots](Screenshots)
 * [Security Hardening](Security-Hardening)
-* [ADMX Install Guide](ADMX-Install-Guide)
 * [Changelog Retired](Changelog-Retired)
-* [User Settings](User-Settings)
